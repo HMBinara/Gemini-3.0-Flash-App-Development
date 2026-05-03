@@ -1,5 +1,5 @@
-🤖 Gemini 2.0 Flash Vision Explorer
-An advanced Multimodal AI application powered by Google's latest Gemini 2.0 Flash Preview model. This application enables users to upload images and interact with them using natural language prompts, performing tasks such as image analysis, text extraction (OCR), and complex visual reasoning.
+🤖 Gemini 3.0 Flash Vision Explorer
+An advanced Multimodal AI application powered by Google's latest Gemini 3.0 Flash Preview model. This application enables users to upload images and interact with them using natural language prompts, performing tasks such as image analysis, text extraction (OCR), and complex visual reasoning.
 
 🚀 Overview
 This project demonstrates the capabilities of Agentic AI and Multimodal LLMs by integrating Gemini's vision features into a user-friendly web interface. Whether it's reading handwritten prescriptions, counting objects, or explaining complex scenes, this tool provides real-time, high-accuracy insights.
@@ -67,5 +67,5 @@ Click "Generate Response" to receive the AI-generated analysis.
 🛡️ Privacy & Security
 This project uses Environment Variables to ensure that API keys are never exposed publicly on GitHub. Always ensure your .env file is listed in your .gitignore.
 
-Developed by https://github.com/HMBinara
+Developed by HMBinara
 Computer Science Undergraduate | Data Science & AI Enthusiast
